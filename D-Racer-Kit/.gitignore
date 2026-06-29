@@ -6,3 +6,13 @@ install/
 __pycache__/
 src/makedb/
 src/inference/
+build/
+install/
+log/
+src/lane/model/*.pth
+src/lane/ufld/
+build/
+install/
+log/
+src/lane/model/*.pth
+src/lane/ufld/
